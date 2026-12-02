@@ -29,13 +29,19 @@ Fourth author, published as **Derui Qi**. The author statement credits me with v
 
 **Scientific data · machine learning · uncertainty**
 
-An AI-assisted research and education project predicting concrete compressive strength from mixture ingredients and curing age.
+A research and educational project predicting concrete compressive strength from mixture ingredients and curing age.
 
 [<img src="https://raw.githubusercontent.com/Derek-Qi/MaterialSense-public/main/reports/explorer-desktop.png" alt="MaterialSense explorer interface" width="720" />](https://github.com/Derek-Qi/MaterialSense-public)
 
 Using the UCI Concrete dataset (1,030 observations), the evaluation groups repeated mixture formulations. Across ten recorded grouped resplits, MAE was **4.157 ± 0.609 MPa** and RMSE **5.641 ± 0.788 MPa**; these are split-to-split variations, not confidence intervals or independent material experiments.
 
 Prediction intervals, novelty warnings, ablations and failure cases are documented. Cross-source assessment is exploratory; the project is **not validated for engineering design**.
+
+### [FAT12 Disk Lab](https://github.com/Derek-Qi/FAT12-Disk-Lab)
+
+**File systems · software engineering · reproducible experiments**
+
+A local FAT12 disk-image workbench for inspecting allocation and previewing compaction while preserving active file contents and directory metadata. Fixed-seed experiments and interoperability checks are documented in the repository. The project is educational software, not a production filesystem driver.
 
 ### [Assistive Vision Glasses](https://derekqi.com/projects/zhixing-jingling/)
 
