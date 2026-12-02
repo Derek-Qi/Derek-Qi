@@ -41,7 +41,13 @@ Prediction intervals, novelty warnings, ablations and failure cases are document
 
 **File systems · software engineering · reproducible experiments**
 
-A local FAT12 disk-image workbench for inspecting allocation and previewing compaction while preserving active file contents and directory metadata. Fixed-seed experiments and interoperability checks are documented in the repository. The project is educational software, not a production filesystem driver.
+A local FAT12 disk-image workbench for inspecting allocation, previewing compaction, and applying plans. Its documented checks cover preservation of active file contents and directory metadata. Fixed-seed experiments and interoperability checks are documented in the repository. The project is educational software, not a production filesystem driver.
+
+### [CPU Scheduling Lab](https://github.com/Derek-Qi/cpu-scheduling-lab)
+
+**Operating systems · scheduling · simulation**
+
+A standalone Python model compares preemptive fixed-priority scheduling with round robin using reproducible workloads. Traces and metrics describe simulated behavior in ticks; they do not establish real-time kernel correctness or hardware latency.
 
 ### [Assistive Vision Glasses](https://derekqi.com/projects/zhixing-jingling/)
 
